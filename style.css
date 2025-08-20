@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    height: 120vh;
+    background-color:#fef0d3;
+    padding: 0 12%;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+}
+
+a{
+    text-decoration: none;
+}
+
+.logo{
+    font-size: 30px;
+    font-weight: bold;
+    color: #815228;
+}
+
+.menu a{
+    color: #333;
+}
+
+.menu ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    align-items: center;
+}
+
+.menu a:hover{
+    color: red;
+}
+
+.btn{
+    padding: 8px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #815228;
+    color: white;
+    transition: 0.5s;
+}
+
+.btn:hover{
+    background-color: red;
+}
+
+.home{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    margin: 20px;
+}
+
+.home h4{
+    font-size: 72px;
+    color: #815228;
+}
+
+.home h1{
+    font-size: 50px;
+    color: #815228;
+    line-height: 35px;
+}
+
+.images{
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.images img{
+   width: 20%;
+   height: 350px;
+   object-fit: cover;
+   border-radius: 20px;
+   transition: 0.5s;
+}
+
+.images img:hover{
+    width: 30%;
+    cursor: pointer;
+    filter: contrast(1.1);
+}
